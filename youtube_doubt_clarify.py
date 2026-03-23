@@ -20,7 +20,7 @@ if st.button("Get Transcript"):
             for i in transcript:
                 text += i.text + " "
 
-            st.write("Transcript Loaded ✅")
+            st.write("Transcript Loaded")
             st.write(text[:1000])
 
         except Exception as e:
